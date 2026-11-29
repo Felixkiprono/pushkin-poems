@@ -1,0 +1,16 @@
+{
+  "name": "pushkin-poems",
+  "version": "1.0.0",
+  "description": "Poems by Alexander Pushkin in the original Russian, served from SQLite and shown on one terminal-style slideshow page.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node src/seed.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT"
+}
